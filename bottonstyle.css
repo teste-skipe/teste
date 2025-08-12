@@ -1,0 +1,33 @@
+    /* Estilo básico para os botões */
+    .social-buttons {
+      display: flex;
+      justify-content: right;
+      margin-top: 30px;
+    }
+
+    .social-button {
+      display: inline-flex;
+      align-items: center;
+      padding: 10px;
+      background-color: #3498db; /* Cor de fundo dos botões */
+      color: #fff; /* Cor do texto dos botões */
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .social-button:hover {
+      background-color: #2980b9; /* Cor de fundo dos botões ao passar o mouse */
+    }
+
+    /* Ícones dos botões */
+    .social-button i {
+      margin-right: 5px;
+    }
+
+    /* Estilos específicos para cada botão */
+    .share-button {
+      background-color: #f39c12; /* Cor de fundo específica para o botão "Compartilhar" */
+    }
+ 

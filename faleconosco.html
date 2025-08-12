@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://stijndv.com">
+    <link rel="stylesheet" href="https://stijndv.com/fonts/Eudoxus-Sans.css">
+    <title>Fale Conosco</title>
+    <style>
+        body {
+            font-family: Eudoxus Sans, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #7ed957;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 30px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+        }
+
+        input[type="submit"] {
+            background-color: #7ed957;
+            color: #fff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #7ed957;
+        }
+
+        input[type="reset"] {
+            background-color: #7ed957;
+            color: #fff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+
+        input[type="reset"]:hover {
+            background-color: #7ed957;
+        }
+        
+        /* Estilos do rodapé */
+        footer {
+            background-color: #7ed957;
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        /* Estilizando o link no rodapé quando passa o mouse por cima */
+        footer a :hover {
+            color: #0f5208;
+            text-decoration:underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Fale Conosco</h1>
+    </header>
+    <div class="container">
+        <h2>Envie sua mensagem</h2>
+        <form action="mailto:iformandovc@gmail.com.br" method="post" enctype="text/plain">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" rows="6" required></textarea>
+
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Limpar">
+            
+        </form>
+    </div>
+
+    <footer>
+        <a>
+            <p>&copy; 2023 IFormando - Todos os direitos reservados</p>
+        </a>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="bottonstyle.css">
+    <link rel="preconnect" href="https://stijndv.com">
+    <link rel="stylesheet" href="https://stijndv.com/fonts/Eudoxus-Sans.css">
+    
+    <title>O fim da SNCT</title>
+</head>
+
+<body>
+    <header>
+        <a href="index.html"><img src="imagens/logo IFormando.png" alt="Logo IFormando"></a>
+        <nav>
+            <div class="menu-icon" onclick="toggleMenu()">&#9776;</div>
+            <ul>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="index.html">Notícias recentes</a></li>
+                <li><a href="faleconosco.html">Fale Conosco</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="articleAlone">
+        <div>
+        <h2>O fim da SNCT (ainda bem!)</h2>
+        <time datetime="2023-12-07">Publicado: 07 de Dezembro de 2023</time>
+        <p> Vai aí um resuminho do que aconteceu nessa semana tão esperada (afinal, são 12 pontos) e temida pelos alunos.
+        <p>No dia 04 tivemos a oportunidade de assistir uma palestra incrível na UFVJM com a Maria, que falou um pouco sobre como ser sustentável no dia a dia e a importância de mudar nossas atitudes. 
+        <p>Já, no dia 05, foi o nosso dia, dia de mostrarmos tudo que trabalhamos para ser apresentado na feira; lá pudemos conferir trabalhos como: IF - Portas Abertas, Química no Dia a Dia, Game Show e  sobre a Apicultura. Além disso, tivemos a oportunidade de desfrutar, durante o horário de almoço, um desfile feito *somente*  com roupas sustentáveis, ficou lindo demais! 
+        <p>E, no dia 06 foi o dia de oficinas e minicursos, esperamos que vocês tenham curtido, pelo menos um pouquinho. 
+        <p>Por fim, no dia 07 tivemos a honra de prestigiar palestras e oficinas enriquecedoras acerca da Cultura negra afro-brasileira. Parabenizamos Williams e o NEABI por realizarem um trabalho muito bom e com um objetivo tão lindo! 
+        <p>O tema sustentabilidade se adequou muito bem aos alunos, tivemos apresentações lindas e trabalhos muuuuito bem feitos, é incrível poder participar disso e chegar ao final com a sensação de trabalho cumprido! 
+        <p>Esperamos que vocês tenham gostado (e tirem os 12 pontos merecidos), pra quem fica, ano que vem tem mais e pra quem vai (nossos 3ºões), desejamos que vocês tenham aproveitado ao máximo nossa última SNCT.
+            </p>
+            <p></p>
+
+    <div class="container">
+            <img src="imagens/fimsnct.jpg" alt="Imagem Centralizada" class="centered-image">
+    </div>
+
+    <div class="social-buttons">
+        <button id="compartilharBtn" class="social-button share-button">Compartilhar</button>
+      </div>
+
+        </div>
+    </section>
+
+   <!-- Rodapé -->
+   <footer >  
+    <script>
+        document.getElementById('compartilharBtn').addEventListener('click', function() {
+            // Obtém o link do site
+            var linkDoSite = window.location.href;
+
+            // Cria um elemento de input para armazenar temporariamente o link
+            var inputElement = document.createElement('input');
+            inputElement.value = linkDoSite;
+
+            // Adiciona o elemento de input ao corpo do documento
+            document.body.appendChild(inputElement);
+
+            // Seleciona o conteúdo do input
+            inputElement.select();
+
+            // Copia o conteúdo selecionado para a área de transferência
+            document.execCommand('copy');
+
+            // Remove o elemento de input temporário
+            document.body.removeChild(inputElement);
+
+            // Alerta o usuário que o link foi copiado
+            alert('Link copiado para a área de transferência: ' + linkDoSite);
+        });
+    </script>
+    <a>
+        <p>&copy; 2023 IFormando - Todos os direitos reservados</p>
+    </a>
+</footer>
+</body>
+</html>

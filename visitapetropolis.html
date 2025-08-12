@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="bottonstyle.css">
+    <link rel="preconnect" href="https://stijndv.com">
+    <link rel="stylesheet" href="https://stijndv.com/fonts/Eudoxus-Sans.css">
+    <script src="script.js"></script>
+    <title>Visita Petrópolis</title>
+</head>
+
+<body>
+    <header>
+        <a href="index.html"><img src="imagens/logo IFormando.png" alt="Logo IFormando"></a>
+        <nav>
+            <div class="menu-icon" onclick="toggleMenu()">&#9776;</div>
+            <ul>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="index.html">Notícias recentes</a></li>
+                <li><a href="faleconosco.html">Fale Conosco</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="articleAlone">
+        <div>
+        <h2>A turma preferida de Thiago Bicalho em uma viagem técnica! Aos outros cursos: chora não bb.</h2>
+        <time datetime="2023-11-06">Publicado: 06 de Novembro de 2023</time>
+        <p>Os Estudantes do 3ºinfo, participaram na última semana, de uma Visita Técnica na cidade do Brasil Imperial, Petrópolis, localizada no Estado do Rio de Janeiro. Além dos estudantes, viajam conosco Thiago Bicalho Ferreira, José Willians Simplicio da Silva, Larisse Colen de Oliveira, Kirley Pereira e Zelito Viana Neves (os queridos que dirigiram horrendas 12h).
+        <p>A cidade de Petrópolis/RJ é um verdadeiro tesouro histórico e cultural do Brasil. Fundada em 1843 por Dom Pedro II, a cidade foi feita para a família imperial vir curtir o verão no Brasil. Hoje, é reconhecida não apenas por sua arquitetura singular, mas também pelo seu rico patrimônio histórico.
+        <p>Para fazer inveja e citar tudo que conhecemos: Palácio de Cristal, Catedral de São Pedro de Alcântara, Catedral Luterana de Petrópolis, Palácio Quitandinha, Supercomputador do LNCC, Palácio Imperial: Museu Casa de Santos Dumont e Castelo de Itaipava. Também pudemos ver: a Casa da Princesa Isabel, conhecer a Réplica do Avião 14⁰ Bis, a Casa de Rui Barbosa, o Museu de Cera e o Museu da FEB (Força Expedicionária Brasileira). Além disso, prestigiamos o espetáculo: "Um Sarau Imperial de Petrópolis". 
+        <p>Essa viagem vai ficar marcada na memória e no coração de nós, estudantes. Somos imensamente gratos pela oportunidade!</p>
+        <p></p>
+
+        <div class="container">
+            <img src="imagens/Visita-Teo-1.jpg" alt="Imagem Centralizada" class="centered-image">
+        </div>
+
+        <div class="social-buttons">
+            <button id="compartilharBtn" class="social-button share-button">Compartilhar</button>
+          </div>
+
+        </div>
+    </section>
+
+   <!-- Rodapé -->
+   <footer>
+    <script>
+        document.getElementById('compartilharBtn').addEventListener('click', function() {
+            // Obtém o link do site
+            var linkDoSite = window.location.href;
+
+            // Cria um elemento de input para armazenar temporariamente o link
+            var inputElement = document.createElement('input');
+            inputElement.value = linkDoSite;
+
+            // Adiciona o elemento de input ao corpo do documento
+            document.body.appendChild(inputElement);
+
+            // Seleciona o conteúdo do input
+            inputElement.select();
+
+            // Copia o conteúdo selecionado para a área de transferência
+            document.execCommand('copy');
+
+            // Remove o elemento de input temporário
+            document.body.removeChild(inputElement);
+
+            // Alerta o usuário que o link foi copiado
+            alert('Link copiado para a área de transferência: ' + linkDoSite);
+        });
+    </script>
+    <a>
+        <p>&copy; 2023 IFormando - Todos os direitos reservados</p>
+    </a>
+</footer>
+
+</body>
+</html>

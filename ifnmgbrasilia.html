@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="bottonstyle.css">
+    <link rel="preconnect" href="https://stijndv.com">
+    <link rel="stylesheet" href="https://stijndv.com/fonts/Eudoxus-Sans.css">
+    
+    <title>IFNMG em Brasília</title>
+</head>
+
+<body>
+    <header>
+        <a href="index.html"><img src="imagens/logo IFormando.png" alt="Logo IFormando"></a>
+        <nav>
+            <div class="menu-icon" onclick="toggleMenu()">&#9776;</div>
+            <ul>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="index.html">Notícias recentes</a></li>
+                <li><a href="faleconosco.html">Fale Conosco</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="articleAlone">
+        <div>
+        <h2>IFNMG em Brasília -  A potência e a aplicabilidade de pesquisas, tecnologias e inovação em desenvolvimento nas gerais</h2>
+        <time datetime="2023-11-13">Publicado: 13 de Novembro de 2023</time>
+        <p>O IFNMG participou da 3ª Semana Nacional EPT, conectando histórias e sonhos à educação profissional e tecnológica. O evento acontece em Brasília e inclui exposições, workshops, seminários, debates, apresentações culturais e oficinas. 
+        <p>E o tema desse ano foi: “Futuro conectado: educação profissional para reconstruir o Brasil”.
+        <p>Para a programação da 3ª Semana Nacional da Educação Profissional e Tecnológica (EPT), estudantes e pesquisadores do IFNMG estão demonstrando quatro projetos de diferentes campi (sim, o plural de ‘campus’ é campi).
+            <p> Vamos prestigiar os nossos! Seguem alguns projetos de alunos/docentes de tchó-tchó.
+            <p></p>
+            <b>Do zero ao robô seguidor de linha com LEGO</b>
+            <p>Ramom Maisch de Morais, estudante do IFNMG - Câmpus Teófilo Otoni
+                <p> Na oficina “Do zero ao robô seguidor de linha com LEGO”, o participante terá a oportunidade de entender como os robôs funcionam, como construir e programar o seu próprio robô com blocos de lego. A oficina visa permitir que o participante aprenda do zero os princípios de lógica de programação, sensoriamento, tomada de decisão e controle, aplicando todos os conhecimentos no seu seguidor de linhas, deixando ele cada vez mais rápido e preciso. 
+            <p></p>
+            <b>Fotografia: registro de memórias e produção de conteúdos digitais</b>
+            <p>Sáskia Alves Braga de Carvalho Otoni, estudante do IFNMG-Câmpus Teófilo Otoni
+                <p>A oficina oferece uma oportunidade para aprender e aprimorar as habilidades fotográficas dos participantes, bem como explorar a fascinante interseção entre a fotografia tradicional e a produção de conteúdos digitais.
+            <p></p>
+            <b>Oficina de programação competitiva: fomentando o raciocínio lógico e a criatividade</b>
+            <p>Renildo Ismael Felix da Costa, docente do IFNMG-Câmpus Teófilo Otoni e Mahirame Chulú Murta Viana, estudante do IFNMG-Câmpus Teófilo Otoni
+            <p>O projeto tem como objetivo tornar o conhecimento de programação acessível e empoderar atores sociais de várias áreas, não apenas da Tecnologia da Informação. A oficina utiliza a plataforma gratuita Neps Academy e o ambiente de desenvolvimento Code Blocks para ensinar programação de forma estruturada e educativa, promovendo o desenvolvimento de habilidades lógicas. Ao final, os participantes terão adquirido habilidades para resolver desafios lógicos, participar de competições de programação e aplicar a lógica de programação em tarefas cotidianas.
+             </p>
+            <p></p>
+
+    <div class="social-buttons">
+        <button id="compartilharBtn" class="social-button share-button">Compartilhar</button>
+      </div>
+
+        </div>
+    </section>
+
+   <!-- Rodapé -->
+   <footer >  
+    <script>
+        document.getElementById('compartilharBtn').addEventListener('click', function() {
+            // Obtém o link do site
+            var linkDoSite = window.location.href;
+
+            // Cria um elemento de input para armazenar temporariamente o link
+            var inputElement = document.createElement('input');
+            inputElement.value = linkDoSite;
+
+            // Adiciona o elemento de input ao corpo do documento
+            document.body.appendChild(inputElement);
+
+            // Seleciona o conteúdo do input
+            inputElement.select();
+
+            // Copia o conteúdo selecionado para a área de transferência
+            document.execCommand('copy');
+
+            // Remove o elemento de input temporário
+            document.body.removeChild(inputElement);
+
+            // Alerta o usuário que o link foi copiado
+            alert('Link copiado para a área de transferência: ' + linkDoSite);
+        });
+    </script>
+    <a>
+        <p>&copy; 2023 IFormando - Todos os direitos reservados</p>
+    </a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="bottonstyle.css">
+    <link rel="preconnect" href="https://stijndv.com">
+    <link rel="stylesheet" href="https://stijndv.com/fonts/Eudoxus-Sans.css">
+    <script src="script.js"></script>
+    <title>Alunos do Curso Técnico em Equipamentos Biomédicos realizam visita na Clínica do Hospital Santa Rosália</title>
+</head>
+
+<body>
+    <header>
+        <a href="index.html"><img src="imagens/logo IFormando.png" alt="Logo IFormando"></a>
+        <nav>
+            <div class="menu-icon" onclick="toggleMenu()">&#9776;</div>
+            <ul>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="index.html">Notícias recentes</a></li>
+                <li><a href="faleconosco.html">Fale Conosco</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="articleAlone">
+        <div>
+        <h2>Alunos do Curso Técnico em Equipamentos Biomédicos realizam visita na Clínica do Hospital Santa Rosália.</h2>
+        <time datetime="2023-10-20">Publicado: 20 de Outubro de 2023</time>
+<p>ps: Eii, Thigas, leva a gente pra conhecer a Google (:</p>
+
+<p>-> Lembrando que o curso tem como objetivo a formação de profissionais qualificados para a manutenção e gerenciamento de equipamentos médico hospitalares.
+
+<p>A visita feita no dia 20/09/2023 permitiu que grupos de alunos tivessem a oportunidade de conhecer os membros da equipe de Engenharia do hospital, o que eles fazem, seus espaços de trabalho, bem como perceber a grandeza que existe no parque tecnológico hospitalar.  
+
+<p>Os alunos assistiram diversos procedimentos de manutenção preventiva de equipamentos e até mesmo realizaram alguns testes de desempenho e segurança. São momentos importantes e enriquecedores para a formação, colocando em prática o que é visto em aula.</p>
+            
+<div class="container">
+    <img src="imagens/alunoscurso.jpeg" alt="Imagem Centralizada" class="centered-image">
+</div>
+
+<div class="social-buttons">
+    <button id="compartilharBtn" class="social-button share-button">Compartilhar</button>
+  </div>
+    </section>
+
+   <!-- Rodapé -->
+   <footer>
+    <script>
+        document.getElementById('compartilharBtn').addEventListener('click', function() {
+            // Obtém o link do site
+            var linkDoSite = window.location.href;
+
+            // Cria um elemento de input para armazenar temporariamente o link
+            var inputElement = document.createElement('input');
+            inputElement.value = linkDoSite;
+
+            // Adiciona o elemento de input ao corpo do documento
+            document.body.appendChild(inputElement);
+
+            // Seleciona o conteúdo do input
+            inputElement.select();
+
+            // Copia o conteúdo selecionado para a área de transferência
+            document.execCommand('copy');
+
+            // Remove o elemento de input temporário
+            document.body.removeChild(inputElement);
+
+            // Alerta o usuário que o link foi copiado
+            alert('Link copiado para a área de transferência: ' + linkDoSite);
+        });
+    </script>
+    <a>
+        <p>&copy; 2023 IFormando - Todos os direitos reservados</p>
+    </a>
+</footer>
+
+</body>
+</html>

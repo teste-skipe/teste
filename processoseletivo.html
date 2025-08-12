@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="bottonstyle.css">
+    <link rel="preconnect" href="https://stijndv.com">
+    <link rel="stylesheet" href="https://stijndv.com/fonts/Eudoxus-Sans.css">
+    <script src="script.js"></script>
+    <title>Ei, bora ingressar no IFNMG?</title>
+</head>
+
+<body>
+    <header>
+        <a href="index.html"><img src="imagens/logo IFormando.png" alt="Logo IFormando"></a>
+        <nav>
+            <div class="menu-icon" onclick="toggleMenu()">&#9776;</div>
+            <ul>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="index.html">Notícias recentes</a></li>
+                <li><a href="faleconosco.html">Fale Conosco</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="articleAlone">
+        <div>
+        <h2>Ei, bora ingressar no IFNMG?</h2>
+        <time datetime="2023-11-01">Publicado: 01 de Novembro de 2023</time>
+        <p>Mais dois editais do Processo Seletivo de cursos técnicos gratuitos para o ano de 2024 foram lançados!</p>   
+        <p>Agora, os editais trazem informações referentes aos cursos que irão selecionar os estudantes por meio de provas. Como saber se posso ingressar? </p>
+        <p>A resposta é simples: qualquer pessoa pode fazer a prova, entretanto somente aqueles que concluíram o ensino médio (e passarem na prova) poderão ingressar.
+            As opções de cidades em que existem os cursos técnicos integrados ao ensino médio dos Campi Almenara, Diamantina, Janaúba, Januária, Montes Claros, Pirapora, Porteirinha e Teófilo Otoni (o maioral né).
+            Vocês realmente ficam o dia todo na escola?? (carinha assustada)
+            Nem sempre, os horários de aula variam conforme os cursos e os anos, mas a proposta inicial é de que sim, ficaríamos integral. Vale lembrar que, no IF, além das aulas de um “ensino médio normal”, você aprende também acerca da área escolhida!
+        <p>Como assim eu tenho que escolher uma área?</p>
+            Pois é, você precisa escolher um curso para fazer integrado ao ensino médio e não é tão assustador quanto parece. Aqui no nosso campus você pode escolher entre Agropecuária, Gestão e Informática (the best)!
+        <p> Corre, porque as inscrições já começaram, desde o dia 04/10 através de um formulário eletrônico disponível no site do IFNMG. Além disso, lá você encontra todas as informações necessárias (naqueles editais). </p>
+            <p></p>
+            
+    <div class="container">
+        <img src="imagens/PS_TECNICOS_1-2024_CAPA_NOTICIA_PORTAL_640__480_px_800__173_px.png" alt="Imagem Centralizada" class="centered-image">
+    </div>
+
+    <div class="social-buttons">
+        <button id="compartilharBtn" class="social-button share-button">Compartilhar</button>
+      </div>
+
+        </div>
+    </section>
+
+   <!-- Rodapé -->
+   <footer>
+    <script>
+        document.getElementById('compartilharBtn').addEventListener('click', function() {
+            // Obtém o link do site
+            var linkDoSite = window.location.href;
+
+            // Cria um elemento de input para armazenar temporariamente o link
+            var inputElement = document.createElement('input');
+            inputElement.value = linkDoSite;
+
+            // Adiciona o elemento de input ao corpo do documento
+            document.body.appendChild(inputElement);
+
+            // Seleciona o conteúdo do input
+            inputElement.select();
+
+            // Copia o conteúdo selecionado para a área de transferência
+            document.execCommand('copy');
+
+            // Remove o elemento de input temporário
+            document.body.removeChild(inputElement);
+
+            // Alerta o usuário que o link foi copiado
+            alert('Link copiado para a área de transferência: ' + linkDoSite);
+        });
+    </script>
+    <a>
+        <p>&copy; 2023 IFormando - Todos os direitos reservados</p>
+    </a>
+</footer>
+
+</body>
+</html>
